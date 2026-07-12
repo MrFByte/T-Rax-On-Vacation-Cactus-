@@ -59,4 +59,4 @@ Just remember the golden rule: **Black and white only.**
 
 ---
 
-*No actual Cacti or T-Rexes were harmed in the making of this game.*
+**No actual Cacti or T-Rexes were harmed in the making of this game.**
