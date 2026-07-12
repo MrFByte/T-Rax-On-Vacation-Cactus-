@@ -1,4 +1,5 @@
 # 🌵 T-Rax on Vacation: Cactus 🦖🏖️
+[![Play Live](https://img.shields.io/badge/Play_Live-Vercel-black?style=for-the-badge&logo=vercel)](https://t-rax-on-vacation-cactus.vercel.app/)
 
 > *What happens when the internet is back on and the Chrome Dinosaur finally takes a vacation?* 
 
@@ -8,18 +9,14 @@ In this shocking role-reversal of the classic Chrome offline game, you play as a
 
 Don't wake them up. You won't like them when they're awake.
 
+![T-Rax Gameplay Demo](./DEMO/game-play.png)
+
 ## 🎮 How to Play
 
 - **Jump:** Hit `Spacebar` or click the screen.
 - **Survive:** Leap over the snoozing T-Rexes (they come equipped with umbrellas, martinis, and Zzz's).
-- **The "Game Over" Red:** Survive as long as you can to get a high score. If you fail, the stark, aggressive red of the GAME OVER screen will let you know you ruined someone's nap.
+- **The "Game Over" :** Survive as long as you can to get a high score. If you fail, the stark, aggressive red of the GAME OVER screen will let you know you ruined someone's nap.
 
-## ✨ Features
-
-- **Role Reversal Mechanics:** You are the cactus. Feel the primal fear.
-- **Monochromatic Aesthetic:** Strictly black and white vector graphics, staying true to the offline original. 
-- **The "Game Over" Exception:** The only color you will ever see in this bleak, desert-beach nightmare is RED when you lose.
-- **Zero External Assets:** Every single dino, cactus, and umbrella is drawn programmatically on the `<canvas>` using pure math and `Path2D` SVG magic. No `<img>` tags allowed (except the app logo, of course).
 
 ## 🛠️ Built With
 
@@ -56,9 +53,9 @@ This project has been carefully refactored for maximum developer happiness. No m
 
 ## 🤝 Contributing
 
-Have an idea for a new sleeping dino pose? Want to implement the dreaded exploding Beach Ball that was in the original design doc? Pull requests are highly encouraged! 
+Have an idea for a new sleeping dino pose? Want to implement the dreaded exploding Beach Ball that was in the original design doc? Or even make it 3D? Pull requests are highly encouraged! 
 
-Just remember the golden rule: **Black and white only. Red for Game Over.**
+Just remember the golden rule: **Black and white only.**
 
 ---
 
